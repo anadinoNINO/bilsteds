@@ -1,0 +1,25 @@
+{
+    "name": "Tiffany Johnson",
+    "age": 111,
+    "address": {
+        "street": "Ashley Dale",
+        "city": "Carterton",
+        "state": "Michigan",
+        "zip": "95294"
+    },
+    "contact": {
+        "phone": "(860)287-6980x71898",
+        "servicePhone": "800832193"
+    },
+    "birthday": "1914-16-11",
+    "ip": "168.131.172.44",
+    "foo": "bar",
+    "profile": {
+        "about": "Choice even benefit call nature. Man deal team audience true police another. Candidate wall still.\nPer bring growth impact down drop seem. Between clear often answer.",
+        "bio": "Stage section company its. Never mention something stay."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}
