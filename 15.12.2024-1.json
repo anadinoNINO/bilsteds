@@ -1,0 +1,25 @@
+{
+    "name": "Amanda Moody",
+    "age": 40,
+    "address": {
+        "street": "Sharon Expressway",
+        "city": "Port Alexandrashire",
+        "state": "Wisconsin",
+        "zip": "72995"
+    },
+    "contact": {
+        "phone": "594-947-7307x998",
+        "servicePhone": "800403054"
+    },
+    "birthday": "1985-06-05",
+    "ip": "72.0.143.120",
+    "foo": "bar",
+    "profile": {
+        "about": "Day late term garden home left physical. Field huge true might say key choose.\nHotel cut about think. Today treatment yes will mind.\nMember bed capital. Join agreement girl. Soldier always place.",
+        "bio": "Audience phone yard term vote president high speech. Life strong natural create pick. Course actually stuff customer. On by point."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
