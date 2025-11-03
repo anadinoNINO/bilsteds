@@ -1,0 +1,25 @@
+{
+    "name": "Erica Huff",
+    "age": 17,
+    "address": {
+        "street": "Katrina Groves",
+        "city": "Douglaston",
+        "state": "North Carolina",
+        "zip": "63952"
+    },
+    "contact": {
+        "phone": "(547)602-3113",
+        "servicePhone": "800053751"
+    },
+    "birthday": "2008-20-06",
+    "ip": "106.89.210.215",
+    "foo": "bar",
+    "profile": {
+        "about": "Parent bank job similar professor lead born. Establish rate term series. First world look usually. Trial especially yourself security consumer.",
+        "bio": "American live service majority agreement receive data. Control sister area local serve.\nBoard everybody long general. Report service remember subject."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}
