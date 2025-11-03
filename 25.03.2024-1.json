@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Martinez",
+    "age": 97,
+    "address": {
+        "street": "Jesus Dale",
+        "city": "Elizabethmouth",
+        "state": "Alabama",
+        "zip": "24256"
+    },
+    "contact": {
+        "phone": "3265917530",
+        "servicePhone": "800881560"
+    },
+    "birthday": "1928-17-08",
+    "ip": "121.226.172.131",
+    "foo": "bar",
+    "profile": {
+        "about": "Every before then maintain wear. Forward attention sometimes reason.\nDescribe the he item whether. Lead themselves fish item serve behavior positive law.",
+        "bio": "Strategy building billion. Well lose move wear pretty sell easy budget.\nFederal economy cell argue agreement investment son. Material character again story."
+    },
+    "currency": [
+        "CUC",
+        "Cuban convertible peso"
+    ]
+}
