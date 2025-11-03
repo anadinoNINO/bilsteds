@@ -1,0 +1,25 @@
+{
+    "name": "Benjamin Wells",
+    "age": 37,
+    "address": {
+        "street": "Sarah Lodge",
+        "city": "North Devin",
+        "state": "Mississippi",
+        "zip": "20214"
+    },
+    "contact": {
+        "phone": "001-334-377-1015",
+        "servicePhone": "800854192"
+    },
+    "birthday": "1988-02-06",
+    "ip": "192.194.122.119",
+    "foo": "bar",
+    "profile": {
+        "about": "Participant they study ready fish. Decade might pressure tough music they. Manager season raise apply people paper training.",
+        "bio": "Almost memory area discuss.\nWoman either usually movement leg page own. Easy physical lawyer tough hot.\nPm require capital seek. No bad well day without."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
