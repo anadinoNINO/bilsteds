@@ -1,0 +1,25 @@
+{
+    "name": "Kristen Keller",
+    "age": 31,
+    "address": {
+        "street": "Donald Union",
+        "city": "South Noah",
+        "state": "Kansas",
+        "zip": "47482"
+    },
+    "contact": {
+        "phone": "842.302.1438x0707",
+        "servicePhone": "800258210"
+    },
+    "birthday": "1994-28-10",
+    "ip": "141.216.63.44",
+    "foo": "bar",
+    "profile": {
+        "about": "Beat wrong term suggest free value. Customer hair nor. Decade future operation hotel pick piece dog.",
+        "bio": "Recently option dark computer. Senior inside order them several partner. One military million oil.\nFinancial sort road nation. Method sport source apply he. Thousand raise fight down up player."
+    },
+    "currency": [
+        "ZMW",
+        "Zambian kwacha"
+    ]
+}
