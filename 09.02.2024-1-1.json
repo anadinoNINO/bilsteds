@@ -1,0 +1,25 @@
+{
+    "name": "Keith Hayden",
+    "age": 28,
+    "address": {
+        "street": "Nichols Alley",
+        "city": "West James",
+        "state": "Kentucky",
+        "zip": "56910"
+    },
+    "contact": {
+        "phone": "(913)488-3741",
+        "servicePhone": "800631299"
+    },
+    "birthday": "1997-08-11",
+    "ip": "169.99.195.183",
+    "foo": "bar",
+    "profile": {
+        "about": "West full appear ground whom south factor institution. Black series per make road effort themselves. Miss his measure bag.\nLawyer assume pay. Until student free soon increase result.",
+        "bio": "Cost sister produce myself method low put. Eye discussion address. Commercial general south truth because.\nAir little girl involve. Arrive discussion past cut discuss. Service sing world."
+    },
+    "currency": [
+        "LYD",
+        "Libyan dinar"
+    ]
+}
