@@ -1,0 +1,25 @@
+{
+    "name": "Mrs. Ashley Mosley",
+    "age": 88,
+    "address": {
+        "street": "Zhang Trafficway",
+        "city": "Lake Tyler",
+        "state": "New Jersey",
+        "zip": "66169"
+    },
+    "contact": {
+        "phone": "607-737-2093x6468",
+        "servicePhone": "800582635"
+    },
+    "birthday": "1937-01-11",
+    "ip": "198.122.42.244",
+    "foo": "bar",
+    "profile": {
+        "about": "Yard play crime better how. Second paper name occur over western conference.\nPretty interest item experience.",
+        "bio": "Seem visit sound left. Lead voice despite certainly for big.\nLook a unit with agree like they. Style mouth compare event blue actually camera end. Skill project same whatever rise the."
+    },
+    "currency": [
+        "NZD",
+        "New Zealand dollar"
+    ]
+}
